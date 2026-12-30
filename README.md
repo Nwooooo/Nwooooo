@@ -30,8 +30,42 @@ technician fulfilment, consumable inventory and merchant settlement.
 - Spring Boot 3 / Java 21 / MyBatis-Plus / Vue 3 / TypeScript / Element Plus
   / ECharts, Docker Compose, GitHub Actions, automated tests
 
-More portfolio pieces are in progress: an enterprise AI knowledge-base and
-ticket assistant, and a manufacturing work-order and inventory system.
+### [Enterprise AI Knowledge Base & Ticket Assistant](https://github.com/Nwooooo/enterprise-ai-knowledge-assistant)
+
+Permission-aware RAG Q&A with citations, explicit refusal without evidence,
+ticket drafting with human confirmation, and built-in evaluation + cost
+tracking.
+
+- **Permission filtering at retrieval time**: restricted chunks are never
+  scored, cited, logged, or sent to the model
+- Fixed 30-question evaluation set with measured citation hit rate and
+  refusal accuracy
+- Configurable LLM adapter: zero-key Mock by default, OpenAI-compatible
+  provider by config; PostgreSQL + pgvector in the Docker profile
+- Spring Boot 3 / Java 21 / React / TypeScript, Docker Compose,
+  GitHub Actions, automated tests
+
+### [Manufacturing Work Order & Inventory System](https://github.com/Nwooooo/manufacturing-work-order-system)
+
+Production work orders, multi-level BOM expansion, inventory reservation,
+cost-threshold approvals and batch traceability for small/mid-size
+manufacturers.
+
+- Three-level BOM with loss rates, unit conversion, cycle interception and
+  multi-path aggregation
+- Approval + FIFO batch reservation in one transaction, conditional-update
+  anti-oversell, shortage rollback with a shortage list
+- Reproducible slow-SQL case: 300k-row ledger, batch traceability query
+  44.4 ms → 0.6 ms median after a composite index, with execution plans
+- Spring Boot 3 / Java 21 / React / TypeScript / ECharts, Docker Compose,
+  GitHub Actions, automated tests
+
+### [TokenRonin](https://github.com/Nwooooo/TokenRonin)
+
+A lean-development Skill for AI coding agents: less noise, full proof.
+Cuts redundant confirmation, blind file reading and process output without
+cutting verification; large tool outputs are compressed into retrievable
+views with originals preserved.
 
 ## What I can take on
 
